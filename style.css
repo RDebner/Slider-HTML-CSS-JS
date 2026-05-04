@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    font-family: "Roboto", sans-serif;
+    width: 620px;
+    height: 700px;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 60px;
+}
+
+.container .titulo {
+    /* background-color: blue; */
+    width: 362px;
+    height: 59px;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0;
+    margin: 80px 0 0 60px;
+}
+
+.container .texto {
+    width: 500px;
+    margin: 70px 60px 60px 60px;
+    font-family: Roboto;
+    font-weight: 300;
+    font-size: 25px;
+    line-height: 35px;
+    letter-spacing: 0%;
+}
+
+.container .saiba-mais {
+    width: 149;
+    height: 35;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+    margin-left: 60px;
+}
+
+.red {
+    color: #C50000;
+}
+
+.green {
+    color: #D9DD10;
+}
+
+.orange {
+    color: #A63A17;
+}
+
+.blue {
+    color: #10ACDD;
+}
+
+.botao-esquerdo, .botao-direito{
+    width: 49px;
+    height: 78px;
+    border: none;
+    background-color: transparent;
+}
+
+.botao-esquerdo {
+    cursor: pointer;
+    margin-left: 70px;
+}
+
+.botao-esquerdo:disabled {
+    cursor: default;
+}
+
+.botao-direito {
+    cursor: pointer;
+    margin-left: 950px;
+}
+
+.botao-direito:disabled {
+    cursor: default;
+}
+
+.imagem1 {
+    background-image: url("./src/img/imagem1.png");
+}
+
+.imagem2 {
+    background-image: url("./src/img/imagem2.jpg");
+}
+.imagem3 {
+    background-image: url("./src/img/imagem3.jpg");
+}
+.imagem4 {
+    background-image: url("./src/img/imagem4.jpg");
+}
